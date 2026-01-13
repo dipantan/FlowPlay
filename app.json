@@ -3,10 +3,40 @@
     "scheme": "acme",
     "userInterfaceStyle": "automatic",
     "orientation": "default",
-    "web": {
-      "output": "static"
-    },
     "name": "FlowPlay",
-    "slug": "FlowPlay"
+    "slug": "FlowPlay",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.anonymous.FlowPlay"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.anonymous.FlowPlay",
+      "softwareKeyboardLayoutMode": "pan",
+      "supportsPictureInPicture": true,
+      "statusBar": {
+        "barStyle": "dark-content",
+        "backgroundColor": "#00000000",
+        "translucent": true
+      },
+      "navigationBar": {
+        "barStyle": "dark-content",
+        "backgroundColor": "#00000000"
+      }
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      [
+        "expo-video",
+        {
+          "supportsBackgroundPlayback": true,
+          "supportsPictureInPicture": true
+        }
+      ]
+    ]
   }
 }
